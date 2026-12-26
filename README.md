@@ -47,7 +47,7 @@ A personal bug tracking and knowledge management application built for developer
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/bugvault.git
+git clone https://github.com/aditichaudhary05/bugvault.git
 cd bugvault
 ```
 
